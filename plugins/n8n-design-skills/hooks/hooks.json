@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__(?:[A-Za-z0-9-]+_)*[A-Za-z0-9-]*[nN]8[nN][A-Za-z0-9-]*(?:_[A-Za-z0-9-]+)*__.+$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${PLUGIN_ROOT}/hooks/n8n-reminder.sh\"",
+            "timeout": 3,
+            "statusMessage": "Loading n8n workflow guidance"
+          }
+        ]
+      }
+    ]
+  }
+}

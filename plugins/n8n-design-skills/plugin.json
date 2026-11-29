@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "n8n-design-skills",
+  "version": "0.1.0",
+  "description": "Design, edit, and review n8n workflows in Codex.",
+  "author": {
+    "name": "apps-m8"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "n8n Design Skills",
+        "shortDescription": "Design and review n8n flows",
+        "longDescription": "Build readable n8n workflows with native nodes, explicit field mapping, searchable execution history, and clear canvas layouts.",
+        "developerName": "apps-m8",
+        "category": "Developer Tools",
+        "defaultPrompt": "Review this n8n workflow for readable routing, explicit data mapping, and safe execution logging."
+      }
+    }
+  }
+}

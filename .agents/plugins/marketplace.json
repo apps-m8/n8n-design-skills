@@ -1,0 +1,20 @@
+{
+  "name": "n8n-design-skills",
+  "interface": {
+    "displayName": "n8n Design Skills"
+  },
+  "plugins": [
+    {
+      "name": "n8n-design-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/n8n-design-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
